@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.93%",
-    "time": 740,
-    "timeDay": 196,
-    "timeWeek": 648,
-    "timeMonth": 732,
-    "timeYear": 696,
+    "time": 738,
+    "timeDay": 569,
+    "timeWeek": 663,
+    "timeMonth": 729,
+    "timeYear": 695,
     "dailyMinutesDown": {
       "2025-12-31": 32,
       "2026-01-09": 35,
@@ -31,7 +31,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/api-conexiones.pinbus.com.ico",
     "slug": "api-conexiones",
     "status": "down",
-    "uptime": "18.69%",
+    "uptime": "18.67%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -42,7 +42,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-02": 1125,
+      "2026-12-03": 1348,
+      "2026-12-02": 1440,
       "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
@@ -405,8 +406,7 @@
       "2025-12-07": 1440,
       "2025-12-06": 1440,
       "2025-12-05": 1440,
-      "2025-12-04": 1440,
-      "2025-12-03": 1440
+      "2025-12-04": 1440
     }
   },
   {
@@ -420,10 +420,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.93%",
-    "time": 595,
-    "timeDay": 89,
-    "timeWeek": 280,
-    "timeMonth": 453,
+    "time": 594,
+    "timeDay": 194,
+    "timeWeek": 293,
+    "timeMonth": 444,
     "timeYear": 554,
     "dailyMinutesDown": {
       "2025-12-19": 55,
@@ -441,18 +441,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/pinbus.pe.ico",
     "slug": "page-peru",
     "status": "down",
-    "uptime": "51.04%",
+    "uptime": "51.00%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
     "time": 257,
-    "timeDay": 188,
-    "timeWeek": 160,
+    "timeDay": 206,
+    "timeWeek": 180,
     "timeMonth": 173,
-    "timeYear": 232,
+    "timeYear": 231,
     "dailyMinutesDown": {
-      "2026-12-02": 1125,
+      "2026-12-03": 1348,
+      "2026-12-02": 1440,
       "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
@@ -815,8 +816,7 @@
       "2025-12-07": 1440,
       "2025-12-06": 1440,
       "2025-12-05": 1440,
-      "2025-12-04": 1440,
-      "2025-12-03": 1440
+      "2025-12-04": 1440
     }
   }
 ]
